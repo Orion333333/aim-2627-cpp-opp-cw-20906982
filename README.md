@@ -1,6 +1,8 @@
 # AIM 2627 C++ OOP Coursework 02
 
-仓库拣货机器人任务分配系统。全部任务规格见 [Problem.pdf](Problem.pdf)，本 README 只负责本地启动。
+仓库拣货机器人任务分配系统。全部任务规格见 [Problem.pdf](Problem.pdf)。
+运行与排查见 [docs/README.md](docs/README.md)，设计与调试记录见
+[docs/DESIGN.md](docs/DESIGN.md)。
 
 ```bash
 cmake -S . -B build
@@ -46,6 +48,23 @@ git rev-parse HEAD
 git show --stat HEAD -- .agent-sessions/
 ```
 
-## AI 使用与开发过程（你来写）
+## AI 使用与开发过程
 
-声明是否使用 AI；如使用，说明工具、帮助范围、哪些建议未采用、如何验证结果，并说明 `.agent-sessions/bundles/` 中的归档位置。未使用则明确声明并提供可核对的开发记录；记录不完整时如实说明原因。
+本次开发使用了 ChatGPT Work Mode（Codex）。AI 协助阅读题面与公开测试，
+实现 Inventory、两种 DispatchPolicy、Scheduler、Trace 和 app 输入工具，
+修复 Q4，编写本地演示、补充验证程序及技术文档。
+这些是 AI 辅助生成的实现，学生仍须实际复测、理解并能独立解释全部代码。
+
+没有采用修改测试或构建配置、绕过修改白名单、硬编码验收输出、
+在 ROS 节点复制调度算法、把未执行的测试记为通过等做法。
+Q4 特别保留“第一个空闲站库存不足即拒绝”的原控制流。
+验证证据与环境限制见 docs/DESIGN.md 和 docs/README.md。
+
+当前会话只能写入 D:/cpp，因此在其中保留了一份带原 Git 信息的工作副本；
+用户 Documents/GitHub 中的原仓库未被修改，也未提交或推送任何内容。
+2026-11-27 的人工过程摘要位于
+`.agent-sessions/bundles/2026-11-27-workmode-manual-record.md`。
+这份摘要不是 Agent Session Commit v0.1.5 自动生成的原始会话归档。
+尝试安装指定归档工具时，网络连接被当前环境拒绝，未能完成工具安装、hook 配置和正式归档。
+不能把本次归档状态描述为已满足提交要求；提交前须在可联网的环境中按上文安装并核对，
+同时保留本次会话的真实导出记录。若仍无法完整导出，应向教师如实说明缺失范围。

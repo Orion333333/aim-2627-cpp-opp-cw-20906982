@@ -1,0 +1,81 @@
+{
+  "arguments": [
+    "-x",
+    "c++",
+    "-std=c++17",
+    "-target",
+    "x86_64-w64-windows-gnu",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ferror-limit=8",
+    "-nostdinc",
+    "-ID:/cpp/aim-2627-cpp-opp-cw-20906982/include",
+    "-isystem",
+    "D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++",
+    "-isystem",
+    "D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/x86_64-w64-mingw32",
+    "-isystem",
+    "D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/backward",
+    "-isystem",
+    "D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include",
+    "-isystem",
+    "D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed",
+    "-isystem",
+    "D:/mingw64/x86_64-w64-mingw32/include",
+    "-isystem",
+    "D:/mingw64/include"
+  ],
+  "results": [
+    {
+      "source": "src/app/cli.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/app/main.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/audit/trace.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/debug/main.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/demo/main.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/dispatch/policy.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/dispatch/scheduler.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "src/warehouse/domain.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "tests/public_tests.cpp",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "source": "docs/edge_cases.cpp",
+      "errors": 0,
+      "diagnostics": []
+    }
+  ]
+}
